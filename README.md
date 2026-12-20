@@ -5,8 +5,8 @@
 | Product | What it does |
 | :--- | :--- |
 | **[Cardex](https://cardex.cool)** | Learn a language with flashcards. Build your own packs or explore sets shared by other learners. |
-| **[Bouqetter](https://bouqetter.ru)** | Design a bouquet on a florist’s website, see the price as you go, and send the florist an exact list of flowers. |
-| **[Confetter](https://confetter.ru)** | Build a custom cake on a bakery’s website. Enter the guest count and the builder suggests a diameter and weight. |
+| **[Bouqetter](https://bouqetter.ru)** | Design a bouquet in a 3D widget built with Three.js. Can be integrated in any flower shop website. |
+| **[Confetter](https://confetter.ru)** | Similar to Bouqetter, but for cakes. AI generation for cakes. |
 
 ### Smaller projects
 
