@@ -1,9 +1,5 @@
 ![Roman Mikhalev · rexxless · Backend developer and QC lead](./signal.svg)
 
-I’m Roman. I build backends in PHP and Laravel, lead a quality control team, and teach junior developers.
-
-**What happens if the same webhook arrives twice?** That’s the part of payments I enjoy working on. I want to see two requests in the logs, one fulfilled order, and a test that proves it stays that way.
-
 ### Portfolio
 
 | Product | What it does |
