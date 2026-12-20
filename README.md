@@ -15,3 +15,6 @@ A game library for [nxnative](https://github.com/seedds/nxnative). It picks up e
 
 **[Clawd Work](https://github.com/rexxless/clawd-work-theme)** · JavaScript, SVG  
 I gave a desktop crab a suit, glasses, and a red tie. A script handles the wardrobe change across every animation frame.
+
+### Wanna collaborate?
+Reach me at rexx@duck.com
