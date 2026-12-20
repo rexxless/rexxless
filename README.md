@@ -14,9 +14,6 @@ I’m Roman. I build backends in PHP and Laravel, lead a quality control team, a
 
 ### Public projects
 
-**[Hotel API](https://github.com/rexxless/test_api)** · PHP, Laravel, Docker  
-I left the bugs in this one on purpose. It’s a QA exercise about authentication, permissions, and HTTP responses. Try it before you scroll down to the answer key.
-
 **[nxlauncher](https://github.com/rexxless/nxlauncher)** · Swift, macOS  
 A game library for [nxnative](https://github.com/seedds/nxnative). It picks up each game’s colors from its icon and tracks playtime even when you launch a game from Finder while the app is running.
 
