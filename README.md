@@ -11,7 +11,7 @@
 ### Smaller projects
 
 **[nxlauncher](https://github.com/rexxless/nxlauncher)** · Swift, macOS  
-A game library for [nxnative](https://github.com/seedds/nxnative). It picks up each game’s colors from its icon and tracks playtime even when you launch a game from Finder while the app is running.
+A game library for [nxnative](https://github.com/seedds/nxnative). It track your playtime and make game building simpler with GUI.
 
 **[Clawd Work](https://github.com/rexxless/clawd-work-theme)** · JavaScript, SVG  
 I gave a desktop crab a suit, glasses, and a red tie. A script handles the wardrobe change across every animation frame.
