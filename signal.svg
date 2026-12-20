@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+<title id="title">rexxless — Backend developer and QC lead</title>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#343644"/></pattern>
+  <linearGradient id="wave"><stop stop-color="#16161f"/><stop offset=".35" stop-color="#9780ff"/><stop offset=".7" stop-color="#dbcdff"/><stop offset="1" stop-color="#7c56ff"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="22" fill="#101017"/>
+<rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="2">
+  <path d="M592 240 C740 240 714 -162 891 98 S1070 80 1240 26"/>
+  <path d="M592 237 C740 237 714 -149 891 102 S1070 73 1240 33"/>
+  <path d="M592 234 C740 234 714 -136 891 106 S1070 66 1240 40"/>
+  <path d="M592 231 C740 231 714 -123 891 110 S1070 59 1240 47"/>
+  <path d="M592 228 C740 228 714 -110 891 114 S1070 52 1240 54"/>
+  <path d="M592 225 C740 225 714 -97 891 118 S1070 45 1240 61"/>
+  <path d="M592 222 C740 222 714 -84 891 122 S1070 38 1240 68"/>
+  <path d="M592 219 C740 219 714 -71 891 126 S1070 31 1240 75"/>
+  <path d="M592 216 C740 216 714 -58 891 130 S1070 24 1240 82"/>
+  <path d="M592 213 C740 213 714 -45 891 134 S1070 17 1240 89"/>
+  <path d="M592 210 C740 210 714 -32 891 138 S1070 10 1240 96"/>
+  <path d="M592 207 C740 207 714 -19 891 142 S1070 3 1240 103"/>
+  <path d="M592 204 C740 204 714 -6 891 146 S1070 -4 1240 110"/>
+  <path d="M592 201 C740 201 714 7 891 150 S1070 -11 1240 117"/>
+  <path d="M592 198 C740 198 714 20 891 154 S1070 -18 1240 124"/>
+  <path d="M592 195 C740 195 714 33 891 158 S1070 -25 1240 131"/>
+  <path d="M592 192 C740 192 714 46 891 162 S1070 -32 1240 138"/>
+  <path d="M592 189 C740 189 714 59 891 166 S1070 -39 1240 145"/>
+  <path d="M592 186 C740 186 714 72 891 170 S1070 -46 1240 152"/>
+  <path d="M592 183 C740 183 714 85 891 174 S1070 -53 1240 159"/>
+  <path d="M592 180 C740 180 714 98 891 178 S1070 -60 1240 166"/>
+  <path d="M592 177 C740 177 714 111 891 182 S1070 -67 1240 173"/>
+  <path d="M592 174 C740 174 714 124 891 186 S1070 -74 1240 180"/>
+  <path d="M592 171 C740 171 714 137 891 190 S1070 -81 1240 187"/>
+  <path d="M592 168 C740 168 714 150 891 194 S1070 -88 1240 194"/>
+  <path d="M592 165 C740 165 714 163 891 198 S1070 -95 1240 201"/>
+  <path d="M592 162 C740 162 714 176 891 202 S1070 -102 1240 208"/>
+  <path d="M592 159 C740 159 714 189 891 206 S1070 -109 1240 215"/>
+  <path d="M592 156 C740 156 714 202 891 210 S1070 -116 1240 222"/>
+  <path d="M592 153 C740 153 714 215 891 214 S1070 -123 1240 229"/>
+  <path d="M592 150 C740 150 714 228 891 218 S1070 -130 1240 236"/>
+  <path d="M592 147 C740 147 714 241 891 222 S1070 -137 1240 243"/>
+  <path d="M592 144 C740 144 714 254 891 226 S1070 -144 1240 250"/>
+  <path d="M592 141 C740 141 714 267 891 230 S1070 -151 1240 257"/>
+  <path d="M592 138 C740 138 714 280 891 234 S1070 -158 1240 264"/>
+  <path d="M592 135 C740 135 714 293 891 238 S1070 -165 1240 271"/>
+</g>
+<g font-family="Menlo,Consolas,monospace" font-size="21" letter-spacing="2">
+<circle cx="72" cy="64" r="7" fill="#c1fb72"/>
+<text x="94" y="71" fill="#d2c8fc">ROMAN MIKHALEV</text>
+<text x="62" y="264" fill="#e1deee">BACKEND DEVELOPER  /  QC LEAD</text>
+</g>
+<text x="54" y="204" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="140" letter-spacing="-5" fill="#f8f6ff">re<tspan fill="#c1fb72">xx</tspan>less</text>
+</svg>
