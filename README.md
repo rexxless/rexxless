@@ -8,7 +8,7 @@
 | **[Bouqetter](https://bouqetter.ru)** | Design a bouquet on a florist’s website, see the price as you go, and send the florist an exact list of flowers. |
 | **[Confetter](https://confetter.ru)** | Build a custom cake on a bakery’s website. Enter the guest count and the builder suggests a diameter and weight. |
 
-### Public projects
+### Smaller projects
 
 **[nxlauncher](https://github.com/rexxless/nxlauncher)** · Swift, macOS  
 A game library for [nxnative](https://github.com/seedds/nxnative). It picks up each game’s colors from its icon and tracks playtime even when you launch a game from Finder while the app is running.
