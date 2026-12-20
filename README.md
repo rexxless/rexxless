@@ -6,7 +6,7 @@
 | :--- | :--- |
 | **[Cardex](https://cardex.cool)** | Learn a language with flashcards. Build your own packs or explore sets shared by other learners. |
 | **[Bouqetter](https://bouqetter.ru)** | Design a bouquet in a 3D widget built with Three.js. Can be integrated in any flower shop website. |
-| **[Confetter](https://confetter.ru)** | Similar to Bouqetter, but for cakes. AI generation for cakes. |
+| **[Confetter](https://confetter.ru)** | Similar to Bouqetter, but for cakes. Generate a cake with AI. |
 
 ### Smaller projects
 
